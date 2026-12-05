@@ -106,25 +106,7 @@ class AppDrawer extends StatelessWidget {
         children: [
           Padding(
             padding: const EdgeInsetsDirectional.only(start: 16),
-            child: CircleAvatar(
-              radius: 40,
-              child: ClipOval(
-                clipBehavior: Clip.antiAlias,
-                child: Image.asset(
-                  _logoAsset,
-                  width: 80,
-                  height: 80,
-                  fit: BoxFit.contain,
-                  errorBuilder: (context, error, stackTrace) {
-                    return Icon(
-                      Icons.person,
-                      color: theme.colorScheme.onSurface,
-                      size: 35,
-                    );
-                  },
-                ),
-              ),
-            ),
+            child: const _BrandLogoAvatar(radius: 40),
           ),
           const SizedBox(height: 16),
           Text('Al Akhbar'.tr(), style: theme.textTheme.headlineSmall),
@@ -231,20 +213,7 @@ class _RailBrand extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final logo = CircleAvatar(
-      radius: 20,
-      backgroundColor: theme.colorScheme.surface,
-      child: ClipOval(
-        child: Image.asset(
-          _logoAsset,
-          width: 40,
-          height: 40,
-          fit: BoxFit.contain,
-          errorBuilder: (_, _, _) =>
-              Icon(Icons.newspaper, color: theme.colorScheme.secondary),
-        ),
-      ),
-    );
+    const logo = _BrandLogoAvatar(radius: 20);
 
     return Padding(
       padding: const EdgeInsets.only(top: 12, bottom: 20),
@@ -268,6 +237,47 @@ class _RailBrand extends StatelessWidget {
               ),
             )
           : Semantics(label: 'Al Akhbar'.tr(), child: logo),
+    );
+  }
+}
+
+class _BrandLogoAvatar extends StatelessWidget {
+  final double radius;
+
+  const _BrandLogoAvatar({required this.radius});
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final isDark = theme.brightness == Brightness.dark;
+    final backgroundColor = isDark
+        ? const Color(0xFFEAF1FB)
+        : theme.colorScheme.surface;
+    final size = radius * 2;
+
+    return Container(
+      width: size,
+      height: size,
+      padding: EdgeInsets.all(radius * 0.16),
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        color: backgroundColor,
+        border: Border.all(
+          color: theme.colorScheme.outlineVariant.withValues(alpha: 0.4),
+        ),
+      ),
+      child: ClipOval(
+        clipBehavior: Clip.antiAlias,
+        child: Image.asset(
+          _logoAsset,
+          fit: BoxFit.contain,
+          errorBuilder: (_, _, _) => Icon(
+            Icons.newspaper,
+            color: theme.colorScheme.secondary,
+            size: radius,
+          ),
+        ),
+      ),
     );
   }
 }
