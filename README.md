@@ -2,7 +2,7 @@
 
 **Flutter news-reader application** with headline feeds, categories, regional news selection, article details, live search, bookmarks, light/dark themes, and English/Arabic support.
 
-**Explore:** [Live web demo](https://news-app-five-kappa-90.vercel.app/) · [12-screen portfolio gallery](https://ahmed-gamal-portfolio-alpha.vercel.app/#work)
+**Explore:** [Live web demo](https://news-app-five-kappa-90.vercel.app/) · [Source code on GitHub](https://github.com/Seif928/news_paper_app)
 
 > **Demo note:** The web application requires sign-in. News images and articles are fetched from third-party services; publisher availability and image access can vary.
 
@@ -80,9 +80,8 @@ They do not prevent builds; migrating these imports is a separate update.
 
 ## Developer & contact
 
-**Ahmed Gamal Saeed** — Software Developer focused on Flutter and modern web applications.
+**Seif Mohamed** — Flutter & Modern Web Developer.
 
-- [Portfolio — selected projects and demos](https://ahmed-gamal-portfolio-alpha.vercel.app/)
-- [LinkedIn — professional profile](https://www.linkedin.com/in/ahmed-gamal-saeed-717b54450/)
-- [GitHub — source code](https://github.com/gamal6507-ops)
+- [LinkedIn — professional profile](https://www.linkedin.com/in/seif-mohamed-dev/)
+- [GitHub — source code](https://github.com/Seif928)
 
