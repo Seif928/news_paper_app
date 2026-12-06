@@ -2,7 +2,7 @@
 
 **Flutter news-reader application** with headline feeds, categories, regional news selection, article details, live search, bookmarks, light/dark themes, and English/Arabic support.
 
-**Explore:** [Live web demo](https://news-app-five-kappa-90.vercel.app/) · [Source code on GitHub](https://github.com/Seif928/news_paper_app)
+**Explore:** [Live web demo](https://newspaperapp-psi.vercel.app/) · [Source code on GitHub](https://github.com/Seif928/news_paper_app)
 
 > **Demo note:** The web application requires sign-in. News images and articles are fetched from third-party services; publisher availability and image access can vary.
 
