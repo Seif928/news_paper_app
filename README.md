@@ -21,7 +21,7 @@ NewsAPI key. If a native Google web client override is needed, pass its public I
 with `--dart-define=GOOGLE_WEB_CLIENT_ID=...`; Android otherwise uses its Firebase
 configuration.
 Firebase client configuration is in `lib/firebase_options.dart`.
-The web app uses `news-app-five` via `lib/firebase_web_options.dart`.
+The web app uses `alakhbar-5f66d` via `lib/firebase_web_options.dart`.
 Native apps retain their existing Firebase project. Accounts are specific to
 each project and are not transferred automatically.
 

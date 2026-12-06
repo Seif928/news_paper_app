@@ -1,14 +1,14 @@
-// Firebase client configuration for the web app in news-app-five.
+// Firebase client configuration for the web app in alakhbar-5f66d.
 import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
 
 class WebFirebaseOptions {
   static const web = FirebaseOptions(
-    apiKey: 'AIzaSyDSHQWpeGw67FvlYjSE5fb4mLwEqRiJcFk',
-    appId: '1:978517811391:web:7468156ff4136acf77a60a',
-    messagingSenderId: '978517811391',
-    projectId: 'news-app-five',
-    authDomain: 'news-app-five.firebaseapp.com',
-    storageBucket: 'news-app-five.firebasestorage.app',
-    measurementId: 'G-RVCY2JYJ32',
+    apiKey: 'AIzaSyBgH1Uz2gOWdIYb4kdWizSVzHnD3MShCS4',
+    appId: '1:13035281684:web:73b9f1a7278a7ae6cdf601',
+    messagingSenderId: '13035281684',
+    projectId: 'alakhbar-5f66d',
+    authDomain: 'alakhbar-5f66d.firebaseapp.com',
+    storageBucket: 'alakhbar-5f66d.firebasestorage.app',
+    measurementId: 'G-ZG7ZYKSKSW',
   );
 }
